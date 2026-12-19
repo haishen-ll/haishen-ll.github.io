@@ -1680,6 +1680,12 @@ footer {
 .foot-contact strong{color:var(--ink)}
 .foot-contact a{color:var(--brand);font-weight:600;text-underline-offset:4px}
 .foot-credit{flex-basis:100%;border-top:1px solid var(--line);padding-top:14px;font-size:12px}
+</style><style>
+#references{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:10px;margin-bottom:24px}
+#references a{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px;padding:12px 14px;border-radius:10px;border:1px solid var(--line);font-size:14px;background:var(--surface);text-decoration:none}
+#references a:hover{border-color:var(--brand)}
+#references span{color:var(--ink2);font-size:13px}
+#references .published{color:var(--brand);font-weight:700}
 </style></head>
 <body>
 <div class="mast"><div class="wrap"><a href="#" class="word"><svg viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#008577"/><path d="M3 17h7l4-10 4 18 4-11 2 3h5" fill="none" stroke="white" stroke-width="2.3" stroke-linejoin="round"/></svg>MedAgent</a>
@@ -1695,8 +1701,9 @@ footer {
 
 <section class="bench cite-sec" id="cite"><div class="wrap">
   <div class="eyebrow">Citation</div>
-  <h2 class="title">BibTeX for the Complete Collection</h2>
-  <p class="sub" style="margin-bottom:18px">Copy or download references for all six benchmarks.</p>
+  <h2 class="title">Cite the Benchmarks</h2>
+  <p class="sub" style="margin-bottom:18px">Select a publication to view its source, or copy all six BibTeX entries below.</p>
+  <div id="references"></div>
   <div class="bib-box">
     <div class="btns">
       <button class="btn sm" id="copy-all">Copy All BibTeX</button>
@@ -1748,7 +1755,7 @@ footer {
     affils: '<sup>1</sup>Zhejiang University · <sup>2</sup>Ant Group',
     notes: '* Equal contribution. † Work done during an internship at Ant Group. Correspondence: zhixuanchu@zju.edu.cn',
     links: {
-      paper: 'https://arxiv.org/pdf/2606.23301',
+      paper: 'https://aclanthology.org/2026.emnlp-main.1353.pdf',
       anthology: 'https://aclanthology.org/2026.emnlp-main.1353/',
       code: 'https://github.com/yitong-qiao/EHR-Complex',
       dataset: 'https://www.modelscope.cn/datasets/qiaoyitong/EHR-Complex'
@@ -1912,6 +1919,8 @@ footer {
   author={Qiao, Yitong and Liu, Lei and Shen, Yue and Wang, Jian and Gu, Jinjie and Chu, Zhixuan and Ren, Kui},
   booktitle={Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing},
   year={2026},
+  editor={Lee, Hung-Yi and Dev, Sunipa and Li, Junyi Jessy and Elliott, Desmond},
+  month=oct,
   address={Budapest, Hungary},
   publisher={Association for Computational Linguistics},
   pages={30828--30852},
@@ -2381,12 +2390,12 @@ footer {
       dark_g1: 'rgba(74,222,128,0.24)', dark_g2: 'rgba(134,239,172,0.56)', dark_b1: '#4ADE80',
       dark_g2_1: 'rgba(148,163,184,0.20)', dark_g2_2: 'rgba(203,213,225,0.44)', dark_b2_1: '#94A3B8'
     },
-    title: 'MEDSWE-BENCH: A Benchmark for Biomedical Software Engineering Agents',
+    title: 'MedSWE-Bench: A Benchmark for Biomedical Software Engineering Agents',
     authors: 'Zhaoyang Zhu<sup>*</sup>, Sicong Li<sup>*</sup>, Zihan Liao<sup>*</sup>, Luyao Ma, Zhihua Zhang, Lei Liu<sup>†</sup>, Yue Shen, Jian Wang, Jinjie Gu',
     affils: 'Ant Healthcare, Ant Group',
     notes: '* Equal contribution. † Corresponding author (zhuzhaoyang.zzy@antgroup.com, liulei1497@gmail.com).',
     links: {
-      paper: 'https://arxiv.org/pdf/2612.01540v1',
+      paper: 'https://arxiv.org/pdf/2612.01540',
       code: null,
       codeNote: 'Public code release forthcoming.'
     },
@@ -2524,7 +2533,7 @@ footer {
       }
     ],
     bibtex: `@article{zhu2026medswebench,
-  title={{MEDSWE-BENCH}: A Benchmark for Biomedical Software Engineering Agents},
+  title={{MedSWE-Bench}: A Benchmark for Biomedical Software Engineering Agents},
   author={Zhu, Zhaoyang and Li, Sicong and Liao, Zihan and Ma, Luyao and Zhang, Zhihua and Liu, Lei and Shen, Yue and Wang, Jian and Gu, Jinjie},
   journal={arXiv preprint arXiv:2612.01540},
   year={2026},
@@ -2728,7 +2737,7 @@ footer {
 
   window.SUITE = {
     tiers: T,
-    benchmarks: [ehrComplex, robust, meduigym, medswe, medevm, Object.assign({palette:ehrComplex.palette},{"id": "liveclin", "name": "LiveClin", "venue": "ICLR 2026", "title": "LiveClin: A Live Clinical Benchmark without Leakage", "authors": "Xidong Wang, Shuqi Guo, Yue Shen, Junying Chen, Jian Wang, Jinjie Gu, Ping Zhang, Lei Liu, Benyou Wang", "links": {"paper": "https://arxiv.org/pdf/2602.16747#page=31", "code": "https://github.com/AQ-MedAI/LiveClin", "dataset": "https://huggingface.co/datasets/AQ-MedAI/LiveClin"}, "leaderboards": [{"id": "iclr2026", "label": "ICLR 2026", "metric": "Case accuracy (%)", "cols": ["Rare (1,181)", "Non-rare (226)"], "rows": [{"model": "GPT-5", "provider": "openai", "tier": "prop", "score": 35.5, "vals": [35.65, 35.05]}, {"model": "o3", "provider": "openai", "tier": "prop", "score": 35.7, "vals": [35.99, 34.11]}, {"model": "GPT-4.1", "provider": "openai", "tier": "prop", "score": 31.8, "vals": [31.92, 30.84]}, {"model": "GPT-4.1-mini", "provider": "openai", "tier": "prop", "score": 26.1, "vals": [26.32, 25]}, {"model": "GPT-4o", "provider": "openai", "tier": "prop", "score": 14.7, "vals": [14.23, 17.76]}, {"model": "GPT-4o-mini", "provider": "openai", "tier": "prop", "score": 14.8, "vals": [14.15, 19.34]}, {"model": "InternVL 3.5-241B", "provider": "generic", "tier": "open", "score": 34.4, "vals": [33.89, 37.12]}, {"model": "InternVL 3.5-38B", "provider": "generic", "tier": "open", "score": 18, "vals": [17.28, 21.78]}, {"model": "InternVL 3.5-8B", "provider": "generic", "tier": "open", "score": 12.4, "vals": [11.63, 16.48]}, {"model": "Gemini-2.5 Pro", "provider": "google", "tier": "prop", "score": 33.7, "vals": [33.36, 35.05]}, {"model": "Gemini-2.5 Flash", "provider": "google", "tier": "prop", "score": 19, "vals": [18.54, 20.56]}, {"model": "Gemini-2.0 Flash", "provider": "google", "tier": "prop", "score": 21.4, "vals": [20.61, 25]}, {"model": "Gemini-1.5 Pro", "provider": "google", "tier": "prop", "score": 17.7, "vals": [17.02, 20.28]}, {"model": "Claude-3.7 Sonnet", "provider": "anthropic", "tier": "prop", "score": 25.6, "vals": [25.06, 29.91]}, {"model": "Claude-3.5 Sonnet", "provider": "anthropic", "tier": "prop", "score": 27.3, "vals": [27.01, 29.44]}, {"model": "Claude-3.5 Haiku", "provider": "anthropic", "tier": "prop", "score": 15.3, "vals": [14.92, 19.63]}, {"model": "LingShu-32B", "provider": "generic", "tier": "open", "score": 20.1, "vals": [20, 20.4]}, {"model": "LingShu-7B", "provider": "generic", "tier": "open", "score": 15.3, "vals": [15.24, 15.64]}, {"model": "GLM-4.1V-9B", "provider": "zhipu", "tier": "open", "score": 18.8, "vals": [17.56, 21.96]}, {"model": "MiMo-VL-7B-RL-2508", "provider": "generic", "tier": "open", "score": 10.9, "vals": [10.32, 14.49]}, {"model": "Qwen2.5-VL-72B", "provider": "qwen", "tier": "open", "score": 18.6, "vals": [17.87, 21.96]}, {"model": "Qwen2.5-VL-32B", "provider": "qwen", "tier": "open", "score": 17.2, "vals": [16.49, 21.5]}, {"model": "Qwen2.5-VL-7B", "provider": "qwen", "tier": "open", "score": 7.9, "vals": [7.73, 8.41]}, {"model": "MedGemma-27B It", "provider": "google", "tier": "open", "score": 15.6, "vals": [14.76, 20.04]}, {"model": "MedGemma-4B It", "provider": "google", "tier": "open", "score": 7.5, "vals": [7.56, 7.48]}, {"model": "HuatuoGPT-Vision-7B", "provider": "generic", "tier": "open", "score": 9.2, "vals": [8.73, 13.08]}], "source": "ICLR 2026 \u00b7 Table 12 \u00b7 1,407 cases \u00b7 6,605 questions", "findings": "o3 leads with 35.7% case accuracy, followed by GPT-5 at 35.5%. InternVL 3.5-241B leads on non-rare cases at 37.12%."}], "bibtex": "@inproceedings{wang2026liveclin,\n  title={{LiveClin}: A Live Clinical Benchmark without Leakage},\n  author={Wang, Xidong and Guo, Shuqi and Shen, Yue and Chen, Junying and Wang, Jian and Gu, Jinjie and Zhang, Ping and Liu, Lei and Wang, Benyou},\n  booktitle={International Conference on Learning Representations},\n  year={2026},\n  url={https://arxiv.org/abs/2602.16747}\n}"})]
+    benchmarks: [ehrComplex, robust, meduigym, medswe, medevm, Object.assign({palette:ehrComplex.palette},{"id": "liveclin", "name": "LiveClin", "venue": "ICLR 2026", "title": "LiveClin: A Live Clinical Benchmark without Leakage", "authors": "Xidong Wang, Shuqi Guo, Yue Shen, Junying Chen, Jian Wang, Jinjie Gu, Ping Zhang, Lei Liu, Benyou Wang", "links": {"paper": "https://proceedings.iclr.cc/paper_files/paper/2026/file/9f45b2d4ace7ae425e40c7c1d0d37e64-Paper-Conference.pdf", "code": "https://github.com/AQ-MedAI/LiveClin", "dataset": "https://huggingface.co/datasets/AQ-MedAI/LiveClin", "table": "https://arxiv.org/pdf/2602.16747#page=31"}, "leaderboards": [{"id": "iclr2026", "label": "ICLR 2026", "metric": "Case accuracy (%)", "cols": ["Rare (1,181)", "Non-rare (226)"], "rows": [{"model": "GPT-5", "provider": "openai", "tier": "prop", "score": 35.5, "vals": [35.65, 35.05]}, {"model": "o3", "provider": "openai", "tier": "prop", "score": 35.7, "vals": [35.99, 34.11]}, {"model": "GPT-4.1", "provider": "openai", "tier": "prop", "score": 31.8, "vals": [31.92, 30.84]}, {"model": "GPT-4.1-mini", "provider": "openai", "tier": "prop", "score": 26.1, "vals": [26.32, 25]}, {"model": "GPT-4o", "provider": "openai", "tier": "prop", "score": 14.7, "vals": [14.23, 17.76]}, {"model": "GPT-4o-mini", "provider": "openai", "tier": "prop", "score": 14.8, "vals": [14.15, 19.34]}, {"model": "InternVL 3.5-241B", "provider": "generic", "tier": "open", "score": 34.4, "vals": [33.89, 37.12]}, {"model": "InternVL 3.5-38B", "provider": "generic", "tier": "open", "score": 18, "vals": [17.28, 21.78]}, {"model": "InternVL 3.5-8B", "provider": "generic", "tier": "open", "score": 12.4, "vals": [11.63, 16.48]}, {"model": "Gemini-2.5 Pro", "provider": "google", "tier": "prop", "score": 33.7, "vals": [33.36, 35.05]}, {"model": "Gemini-2.5 Flash", "provider": "google", "tier": "prop", "score": 19, "vals": [18.54, 20.56]}, {"model": "Gemini-2.0 Flash", "provider": "google", "tier": "prop", "score": 21.4, "vals": [20.61, 25]}, {"model": "Gemini-1.5 Pro", "provider": "google", "tier": "prop", "score": 17.7, "vals": [17.02, 20.28]}, {"model": "Claude-3.7 Sonnet", "provider": "anthropic", "tier": "prop", "score": 25.6, "vals": [25.06, 29.91]}, {"model": "Claude-3.5 Sonnet", "provider": "anthropic", "tier": "prop", "score": 27.3, "vals": [27.01, 29.44]}, {"model": "Claude-3.5 Haiku", "provider": "anthropic", "tier": "prop", "score": 15.3, "vals": [14.92, 19.63]}, {"model": "LingShu-32B", "provider": "generic", "tier": "open", "score": 20.1, "vals": [20, 20.4]}, {"model": "LingShu-7B", "provider": "generic", "tier": "open", "score": 15.3, "vals": [15.24, 15.64]}, {"model": "GLM-4.1V-9B", "provider": "zhipu", "tier": "open", "score": 18.8, "vals": [17.56, 21.96]}, {"model": "MiMo-VL-7B-RL-2508", "provider": "generic", "tier": "open", "score": 10.9, "vals": [10.32, 14.49]}, {"model": "Qwen2.5-VL-72B", "provider": "qwen", "tier": "open", "score": 18.6, "vals": [17.87, 21.96]}, {"model": "Qwen2.5-VL-32B", "provider": "qwen", "tier": "open", "score": 17.2, "vals": [16.49, 21.5]}, {"model": "Qwen2.5-VL-7B", "provider": "qwen", "tier": "open", "score": 7.9, "vals": [7.73, 8.41]}, {"model": "MedGemma-27B It", "provider": "google", "tier": "open", "score": 15.6, "vals": [14.76, 20.04]}, {"model": "MedGemma-4B It", "provider": "google", "tier": "open", "score": 7.5, "vals": [7.56, 7.48]}, {"model": "HuatuoGPT-Vision-7B", "provider": "generic", "tier": "open", "score": 9.2, "vals": [8.73, 13.08]}], "source": "ICLR 2026 \u00b7 Table 12 \u00b7 1,407 cases \u00b7 6,605 questions", "findings": "o3 leads with 35.7% case accuracy, followed by GPT-5 at 35.5%. InternVL 3.5-241B leads on non-rare cases at 37.12%."}], "bibtex": "@inproceedings{wang2026liveclin,\n  title={{LiveClin}: A Live Clinical Benchmark without Leakage},\n  author={Wang, Xidong and Guo, Shuqi and Shen, Yue and Chen, Junying and Wang, Jian and Gu, Jinjie and Zhang, Ping and Liu, Lei and Wang, Benyou},\n  booktitle={International Conference on Learning Representations},\n  year={2026},\n  editor={C. Vondrick and B. Hariharan and C. Raffel and L. Pinto and D. Yang and A. Faust},\n  volume={2026},\n  pages={97981--98011},\n  url={https://proceedings.iclr.cc/paper_files/paper/2026/file/9f45b2d4ace7ae425e40c7c1d0d37e64-Paper-Conference.pdf}\n}"})]
   };
 })();
 
@@ -3048,7 +3057,7 @@ footer {
       sec.innerHTML=`<div class="wrap"><div class="bench-head">
       <div class="pill-row"><span class="tag">Multimodal case reasoning</span><span class="tag plain">ICLR 2026</span></div>
       <h2>${b.title}</h2><p class="authors">${b.authors}</p>
-      <div class="actions"><a class="btn primary" href="#rank-liveclin">↑ Leaderboard</a><a class="btn" href="https://arxiv.org/abs/2602.16747" target="_blank" rel="noopener">Paper ↗</a><a class="btn" href="${L.paper}" target="_blank" rel="noopener">Table 12 ↗</a><a class="btn" href="${L.code}" target="_blank" rel="noopener">Code ↗</a><a class="btn" href="${L.dataset}" target="_blank" rel="noopener">Dataset ↗</a></div></div>
+      <div class="actions"><a class="btn primary" href="#rank-liveclin">↑ Leaderboard</a><a class="btn" href="${L.paper}" target="_blank" rel="noopener">Paper ↗</a><a class="btn" href="${L.table}" target="_blank" rel="noopener">Table 12 ↗</a><a class="btn" href="${L.code}" target="_blank" rel="noopener">Code ↗</a><a class="btn" href="${L.dataset}" target="_blank" rel="noopener">Dataset ↗</a></div></div>
       <div class="sub-sec"><h3>How LiveClin measures case reasoning</h3>
       <p>Each case unfolds across a sequence of questions, from the initial assessment through treatment and follow-up. The model sees earlier turns as it interprets new findings. The ICLR evaluation includes 3,757 images and 634 tables across 16 ICD-10 chapters.</p>
       <p>A single wrong answer makes the entire case incorrect. The overall score covers all 1,407 cases. Select <b>Show breakdown</b> to compare 1,181 rare and 226 non-rare cases separately.</p>
@@ -3188,6 +3197,11 @@ footer {
   applyPalettes();
 
   // Combined BibTeX
+  $('#references').innerHTML = benchmarks.map(b => {
+    const source = b.bibtex.match(/url=\{([^}]+)\}/)[1];
+    const published = b.bibtex.startsWith('@inproceedings');
+    return `<a href="${esc(source)}" target="_blank" rel="noopener"><strong>${esc(b.name)}</strong><span class="${published?'published':''}">${esc(b.venue)} ↗</span></a>`;
+  }).join('');
   const all = benchmarks.map((b) => b.bibtex).join('\n\n');
   $('#all-bib').textContent = all;
   $('#copy-all').addEventListener('click', (e) => copy(all, e.target));
