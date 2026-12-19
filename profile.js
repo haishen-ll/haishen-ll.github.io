@@ -711,6 +711,8 @@ window.PROFILE = {
   "projects": [
     {
       "number": "01",
+      "video": "assets/lingsante-3-1-flash.mp4",
+      "poster": "assets/lingsante-3-1-flash.jpg",
       "title": {
         "en": "LingSante-3.1-flash",
         "zh": "LingSante-3.1-flash"

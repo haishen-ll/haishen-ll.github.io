@@ -37,7 +37,14 @@
     $('research-list').innerHTML = p.interests.map(x => `<article><h3>${esc(t(x.title))}</h3><p>${esc(t(x.text))}</p><span class="tags">${esc(t(x.tags))}</span></article>`).join('');
     papers();
     for (const id of ['projects','experience','education','news']) $(id).hidden = !p[id].length;
-    $('project-list').innerHTML = p.projects.map(x => `<article class="project model-card"><div class="model-heading"><div><h3>${link(x.url,t(x.title))}</h3><div class="model-meta">${esc(x.meta)}</div></div></div><p class="model-description">${esc(t(x.text))}</p><dl class="model-stats">${x.stats.map(stat => `<div><dt>${esc(t(stat.label))}</dt><dd>${esc(stat.value)}</dd></div>`).join('')}</dl><div class="model-links">${Object.entries(x.links).map(([label,url])=>link(url,label+' ↗')).join('')}</div></article>`).join('');
+    $('project-list').innerHTML = p.projects.map(x => `<article class="project model-card${x.video ? ' with-video' : ''}"><div class="model-copy"><div class="model-heading"><div><h3>${link(x.url,t(x.title))}</h3><div class="model-meta">${esc(x.meta)}</div></div></div><p class="model-description">${esc(t(x.text))}</p><dl class="model-stats">${x.stats.map(stat => `<div><dt>${esc(t(stat.label))}</dt><dd>${esc(stat.value)}</dd></div>`).join('')}</dl><div class="model-links">${Object.entries(x.links).map(([label,url])=>link(url,label+' ↗')).join('')}</div></div>
+      ${x.video ? `<figure class="launch">
+        <video controls playsinline preload="none" poster="${esc(safe(x.poster))}" src="${esc(safe(x.video))}" aria-label="${esc(t(x.title))} · ${tr('Launch video in English','英文发布视频')}" width="1920" height="1080">
+          ${link(x.video,tr('Open video','打开视频'))}
+        </video>
+        <figcaption><span>${tr('Launch video · English','发布视频 · 英文')} · 1:50</span>${link(x.video,tr('Open video ↗','打开视频 ↗'))}</figcaption>
+      </figure>` : ''}
+    </article>`).join('');
     for (const group of ['experience','education']) $(`${group}-list`).innerHTML = p[group].map(x => `<article class="resume-entry"><div class="resume-date">${esc(t(x.date))}</div><div><h3>${esc(t(x.title))}</h3><p class="resume-subtitle">${esc(t(x.subtitle))}</p>${t(x.text) ? `<p class="resume-detail">${esc(t(x.text))}</p>` : ''}</div></article>`).join('');
     $('news-list').innerHTML = p.news.map(x => `<article class="news-item"><time>${esc(x.date)}</time><p>${esc(t(x.text))}</p></article>`).join('');
     set('contact-label',tr('MORE RESEARCH','更多研究')); set('contact-title',tr('Explore the full research record.','探索更多研究工作。')); set('contact-text',tr('Publication records from Google Scholar · Updated December 19, 2026.','论文信息来源于 Google Scholar · 更新于 2026 年 12 月 19 日。'));
