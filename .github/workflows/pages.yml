@@ -23,6 +23,7 @@ jobs:
           mkdir -p _site
           cp index.html style.css app.js profile.js .nojekyll _site/
           cp -R assets _site/assets
+          cp -R medagent-leaderboard _site/medagent-leaderboard
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload website
