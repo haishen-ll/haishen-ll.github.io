@@ -1,6 +1,4 @@
-// Biography and dates: original repository and user confirmation.
-// Publications: Google Scholar; exclusions applied at user request.
-// Models: official Hugging Face model cards, 2026-11-07.
+// Publications and models reviewed 2026-12-19.
 window.PROFILE = {
   "demo": false,
   "name": {
@@ -75,6 +73,96 @@ window.PROFILE = {
     }
   ],
   "publications": [
+    {
+      "year": "2026",
+      "venue": "arXiv:2612.16318 · 10 Dec 2026",
+      "title": {
+        "en": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+        "zh": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence"
+      },
+      "authors": "LingSante Team",
+      "description": "",
+      "abstract": "",
+      "tags": [
+        "2026"
+      ],
+      "links": {
+        "arXiv": "https://arxiv.org/abs/2612.16318",
+        "Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&oe=GB&user=jssN4RMAAAAJ&sortby=pubdate&citation_for_view=jssN4RMAAAAJ:k_IJM867U9cC"
+      }
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv:2612.12990 · 8 Dec 2026",
+      "title": {
+        "en": "Safety Alignment for Reasoning Models via Segment-aware Reinforcement Learning with On-Policy Self-Reflective Distillation",
+        "zh": "Safety Alignment for Reasoning Models via Segment-aware Reinforcement Learning with On-Policy Self-Reflective Distillation"
+      },
+      "authors": "Y Sun, Q Liu, L Pan, X Zhang, L Liu, Y Shen, Z Chu",
+      "description": "",
+      "abstract": "",
+      "tags": [
+        "2026"
+      ],
+      "links": {
+        "arXiv": "https://arxiv.org/abs/2612.12990",
+        "Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&oe=GB&user=jssN4RMAAAAJ&sortby=pubdate&citation_for_view=jssN4RMAAAAJ:isC4tDSrTZIC"
+      }
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv:2612.01540 · 1 Dec 2026",
+      "title": {
+        "en": "MedSWE-Bench: A Benchmark for Biomedical Software Engineering Agents",
+        "zh": "MedSWE-Bench: A Benchmark for Biomedical Software Engineering Agents"
+      },
+      "authors": "Z Zhu, S Li, Z Liao, L Ma, Z Zhang, L Liu, Y Shen, J Wang, J Gu",
+      "description": "",
+      "abstract": "",
+      "tags": [
+        "2026"
+      ],
+      "links": {
+        "arXiv": "https://arxiv.org/abs/2612.01540",
+        "Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&oe=GB&user=jssN4RMAAAAJ&sortby=pubdate&citation_for_view=jssN4RMAAAAJ:TFP_iSt0sucC"
+      }
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv:2611.38911 · 28 Nov 2026",
+      "title": {
+        "en": "Seed-Evolve-X: Synthesizing Diverse Agentic Tasks through Multi-Strategy Evolution",
+        "zh": "Seed-Evolve-X: Synthesizing Diverse Agentic Tasks through Multi-Strategy Evolution"
+      },
+      "authors": "S Liu, M Long, D Yang, J Yang, J Wang, L Liu, L Zhang, Y Shen, J Wang, J Gu",
+      "description": "",
+      "abstract": "",
+      "tags": [
+        "2026"
+      ],
+      "links": {
+        "arXiv": "https://arxiv.org/abs/2611.38911",
+        "Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&oe=GB&user=jssN4RMAAAAJ&sortby=pubdate&citation_for_view=jssN4RMAAAAJ:bEWYMUwI8FkC"
+      }
+    },
+    {
+      "year": "2026",
+      "venue": "arXiv:2611.30983 · 23 Nov 2026",
+      "title": {
+        "en": "MedUIGym: Evaluating and Training GUI Agents for Clinical Workflows",
+        "zh": "MedUIGym: Evaluating and Training GUI Agents for Clinical Workflows"
+      },
+      "authors": "Y Qiao, L Liu, Y Shen, J Wang, J Gu, Z Chu",
+      "description": "",
+      "abstract": "",
+      "tags": [
+        "2026"
+      ],
+      "links": {
+        "arXiv": "https://arxiv.org/abs/2611.30983",
+        "Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&oe=GB&user=jssN4RMAAAAJ&sortby=pubdate&citation_for_view=jssN4RMAAAAJ:iH-uZ7U-co4C"
+      }
+    },
     {
       "year": "2026",
       "venue": "arXiv preprint arXiv:2610.38391 , 2026",
@@ -624,6 +712,46 @@ window.PROFILE = {
     {
       "number": "01",
       "title": {
+        "en": "LingSante-3.1-flash",
+        "zh": "LingSante-3.1-flash"
+      },
+      "text": {
+        "en": "A medical mixture-of-experts model for clinical reasoning, evidence review and multi-step tasks that use tools.",
+        "zh": "基于混合专家架构的医疗大模型，支持临床推理、证据综述与多步工具调用。"
+      },
+      "meta": "inclusionAI · MIT",
+      "url": "https://huggingface.co/inclusionAI/LingSante-3.1-flash",
+      "stats": [
+        {
+          "value": "560B",
+          "label": {
+            "en": "Total parameters",
+            "zh": "总参数"
+          }
+        },
+        {
+          "value": "25B",
+          "label": {
+            "en": "Active parameters",
+            "zh": "激活参数"
+          }
+        },
+        {
+          "value": "1M",
+          "label": {
+            "en": "Context",
+            "zh": "上下文"
+          }
+        }
+      ],
+      "links": {
+        "Hugging Face": "https://huggingface.co/inclusionAI/LingSante-3.1-flash",
+        "arXiv": "https://arxiv.org/abs/2612.16318"
+      }
+    },
+    {
+      "number": "02",
+      "title": {
         "en": "Ling-3.0-flash-Sante",
         "zh": "Ling-3.0-flash-Sante"
       },
@@ -661,7 +789,7 @@ window.PROFILE = {
       }
     },
     {
-      "number": "02",
+      "number": "03",
       "title": {
         "en": "AntAngelMed",
         "zh": "AntAngelMed"
