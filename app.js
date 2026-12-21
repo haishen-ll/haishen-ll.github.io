@@ -16,7 +16,7 @@
     const boards = [['EHR-Complex','ehr-complex'],['EHR-RobustGym','ehr-robustgym'],['MedUIGym','meduigym'],['MedSWE-Bench','medswe-bench'],['Can LLMs Value the Right Evidence','medevm'],['LiveClin','liveclin'],['DeeperSWE','deeperswe']];
     function benchmark(title) {
       const match = boards.find(([prefix]) => title.startsWith(prefix));
-      return match ? link('/medagent-leaderboard/#rank-' + match[1],tr('Leaderboard ↗','排行榜 ↗')) : '';
+      return match ? link(document.querySelector('.mednav').getAttribute('href') + '#rank-' + match[1],tr('Leaderboard ↗','排行榜 ↗')) : '';
     }
     $('publication-list').innerHTML = p.publications.filter(x => filter === 'All' || x.tags.includes(filter)).map(x => `<article class="paper"><div class="paper-year">${esc(x.year)}</div><div><span class="venue">${esc(x.venue)}</span><h3>${esc(t(x.title))}</h3><p class="authors">${esc(x.authors)}</p><p class="paper-desc">${esc(t(x.description))}</p><div class="paper-links">${Object.entries(x.links).map(([label,url]) => link(url,label + ' ↗')).join('')}${benchmark(t(x.title))}</div>${t(x.abstract) ? `<details><summary>${tr('Read abstract','查看摘要')}</summary><p>${esc(t(x.abstract))}</p></details>` : ''}</div></article>`).join('');
   }
