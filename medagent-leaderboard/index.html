@@ -1650,31 +1650,42 @@ footer {
 @media(min-width:1161px){#dims strong{font-size:14px}#dims button{padding-inline:12px}}
 #liveclin p{max-width:780px;margin:16px auto;color:var(--ink2)}
 #liveclin .actions{flex-wrap:wrap}
-</style><style>#dims{gap:14px;grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:26px}
-#dims button{display:grid;grid-template-columns:48px 1fr;column-gap:15px;row-gap:5px;align-items:center;padding:21px 34px 21px 19px;border-radius:15px;transition:background .15s,border-color .15s}
-#dims svg{grid-row:1/3;float:none;width:48px;padding:11px;margin:0;border-radius:13px}
-#dims strong{font-size:18px;line-height:1.3;letter-spacing:-.45px}
-#dims small{font-size:15px;line-height:1.4}
-#dims button[aria-pressed=true]:after{display:block;top:12px;right:12px;width:17px;line-height:17px}
+</style><style>#dims{grid-template-columns:repeat(7,minmax(0,1fr));gap:12px;margin-bottom:24px}
+.wrap{max-width:1480px}
+#dims button,#dims .cite-card{display:flex;flex-direction:column;align-items:flex-start;gap:5px;padding:17px 13px;border-radius:14px;transition:background .16s,border-color .16s}
+#dims svg{float:none;width:40px;padding:9px;margin:0 0 8px;border-radius:11px}
+#dims strong{font-size:clamp(14px,1.17vw,17px);line-height:1.35;letter-spacing:-.45px;text-wrap:balance}
+#dims small{font-size:clamp(13px,1vw,15px);line-height:1.45;margin-top:auto}
+#dims button[aria-pressed=true]:after{display:block;top:16px;right:13px;width:17px;line-height:17px}
 #dims button[aria-pressed=true] small{color:var(--tone);font-weight:700}
 [data-theme=dark] #dims button[aria-pressed=true] small{color:var(--ink)}
-@media(min-width:1350px){
-.wrap{max-width:1400px}
-#dims{grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
-#dims button{display:flex;flex-direction:column;align-items:flex-start;padding:18px 13px}
-#dims svg{width:42px;padding:9px;margin-bottom:8px}
-#dims strong{font-size:17px}
-#dims button[aria-pressed=true]:after{top:18px;right:15px}
+#dims .cite-card{display:none}
+@media(min-width:1180px){
+#dims{display:flex}
+#dims button{flex:1 0 auto}
+#dims strong{white-space:nowrap}
 }
-@media(max-width:1080px){#dims{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:740px){
-#dims{gap:9px;margin-bottom:16px}
-#dims button{display:flex;flex-direction:column;align-items:flex-start;padding:13px 10px;gap:4px;border-radius:12px}
-#dims svg{width:32px;padding:6px;border-radius:9px;margin-bottom:4px}
-#dims strong{font-size:clamp(13px,3.7vw,16px);letter-spacing:-.3px}
-#dims small{font-size:13px;margin-top:auto}
+@media(min-width:1180px) and (max-width:1439px){
+#dims{gap:9px}#dims button{padding:15px 10px}
 }
-@media(max-width:365px){#dims button{padding-inline:7px}#dims strong{font-size:12px}}
+@media(min-width:740px) and (max-width:1179px){
+#dims{grid-template-columns:repeat(12,minmax(0,1fr));gap:10px}
+#dims button{grid-column:span 3}
+#dims button:nth-child(n+5){grid-column:span 4}
+#dims strong{font-size:clamp(14px,1.8vw,16px)}
+#dims small{font-size:14px}
+#dims svg{width:34px;padding:7px;margin-bottom:4px}
+}
+@media(max-width:739px){
+#dims{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-bottom:16px}
+#dims button,#dims .cite-card{padding:12px 9px;gap:3px;border-radius:11px}
+#dims .cite-card{display:flex;border:1px dashed var(--line);--tone:var(--ink2);color:var(--ink2)}
+#dims .cite-card:hover{background:var(--surface)}
+#dims svg{width:30px;padding:6px;margin-bottom:4px}
+#dims strong{font-size:clamp(12px,3.6vw,16px);letter-spacing:-.3px}
+#dims small{font-size:13px}
+#dims button[aria-pressed=true]:after{top:12px;right:10px}
+}
 </style><style>
 .foot-contact{display:flex;flex-wrap:wrap;align-items:baseline;gap:5px 12px;font-size:15px;color:var(--ink2)}
 .foot-contact strong{color:var(--ink)}
@@ -1687,13 +1698,7 @@ footer {
 #references span{color:var(--ink2);font-size:13px}
 #references .published{color:var(--brand);font-weight:700}
 </style><style>
-#dims button[data-d="6"]{grid-column:1/-1;display:flex;align-items:center;flex-direction:row;gap:12px;padding:10px 38px 10px 14px}
-#dims button[data-d="6"] svg{width:32px;padding:6px;margin:0}
-#dims button[data-d="6"] strong{font-size:16px}
-#dims button[data-d="6"] small{margin:0}
-#dims button[data-d="6"]:after{top:calc(50% - 9px)}
 #deeperswe .sub-sec{max-width:800px;margin-inline:auto}
-@media(max-width:600px){#dims button[data-d="6"]{gap:7px;padding-left:8px}#dims button[data-d="6"] strong{font-size:13px}#dims button[data-d="6"] small{font-size:12px}}
 </style><style>
 @media(max-width:600px){
 #ranking:has(th:nth-child(5)):has(.rail) .rail{display:none}
@@ -1713,7 +1718,7 @@ footer {
 <div class="intro">
 <svg viewBox="0 0 520 156" aria-hidden="true"><defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#299e96" stroke-opacity=".24"/></pattern><linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".38" stop-color="white"/><stop offset=".85" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient><mask id="mask"><rect width="100%" height="100%" fill="url(#fade)"/></mask></defs>
 <g mask="url(#mask)"><rect width="100%" height="100%" fill="url(#grid)"/><g stroke="#0da396" stroke-width="2.4" fill="none" stroke-linejoin="round"><path d="M0 80H97q16 -24 32 0h38l10 14 16-62 18 85 13-37h37q22-46 44 0h34l10 13 15-78 19 119 14-54h32q18-32 36 0h55"/><g fill="white"><circle cx="193" cy="32" r="5"/><circle cx="283" cy="57" r="5"/><circle cx="364" cy="15" r="5"/></g></g></g></svg>
-<h1>Clinical Agent Leaderboard</h1><p>Explore six clinical benchmarks and one general coding benchmark. Each ranks models independently.</p></div>
+<h1>Clinical Agent Leaderboard</h1><p>Compare models across seven independent benchmarks in clinical AI and software engineering.</p></div>
 <div id="dims"></div><section id="results"></section></main>
 <div id="benchmarks"></div>
 
@@ -3373,7 +3378,7 @@ footer {
   function render(){
     const b=benchmarks[di],d=dimensions[di],l=b.leaderboards[split];
     $('#home').style.setProperty('--tone',d[1]);
-    $('#dims').innerHTML=dimensions.map(([title,color,path],i)=>`<button style="--tone:${color}" aria-pressed="${di===i}" data-d="${i}"><svg viewBox="0 0 24 24"><path d="${path}"/></svg><strong>${title}</strong><small>${benchmarks[i].name}</small></button>`).join('');
+    $('#dims').innerHTML=dimensions.map(([title,color,path],i)=>`<button style="--tone:${color}" aria-pressed="${di===i}" data-d="${i}"><svg viewBox="0 0 24 24"><path d="${path}"/></svg><strong>${title}</strong><small>${benchmarks[i].name}</small></button>`).join('') + `<a class="cite-card" href="#cite"><svg viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5zM14 3v5h5M9 12h6M9 16h6"/></svg><strong>Cite Benchmarks</strong><small>BibTeX ↗</small></a>`;
     panel.innerHTML=`<div class="headline"><div><h2>${b.name}</h2><p>${d[3]}</p></div><div class="links"><a class="control" href="#${b.id}">Benchmark details ↓</a><a class="control" target="_blank" rel="noopener" href="${b.links.paper}">Paper ↗</a></div></div>
     <div class="tools"><div class="switches">${labels[di].map((x,i)=>`<button data-split="${i}" aria-pressed="${i===split}">${x}</button>`).join('')}</div>
     <input id="searchModel" type="search" placeholder="Search models" aria-label="Search models"><select id="group" aria-label="Model type"><option value="">All types</option>${[...new Set(l.rows.map(r=>r.tier))].map(k=>`<option value="${k}">${SUITE.tiers[k]}</option>`).join('')}</select>

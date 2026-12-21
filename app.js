@@ -29,8 +29,8 @@
     set('language', tr('中文','English')); $('language').setAttribute('aria-label',tr('切换为中文','Switch to English'));
     $('socials').innerHTML = [link(p.email ? `mailto:${p.email}` : '',tr('Email ↗','邮箱 ↗')),link(p.links.scholar,'Google Scholar ↗'),link(p.links.github,'GitHub ↗'),link(p.links.cv,tr('Curriculum Vitae ↗','个人简历 ↗'))].join('');
     set('board-title',tr('Leaderboard','排行榜'));
-    set('coding-label',tr('Repository-level coding ↗','仓库级编程 ↗'));
-    set('board-summary',tr('Explore six clinical benchmarks and a separate evaluation of coding agents.','查看六项临床评测，以及独立的通用编程智能体评测。'));
+    set('index-cite',tr('Cite suite ↗','引用合集 ↗'));
+    set('board-summary',tr('Compare models across seven benchmarks in clinical AI and software engineering.','查看临床人工智能与软件工程领域的七项独立评测。'));
     if (p.portrait && safe(p.portrait) && !document.querySelector('.portrait')) { const img = document.createElement('img'); img.className = 'portrait'; img.src = p.portrait; img.alt = t(p.name); document.querySelector('.network').replaceWith(img); }
     const portrait = document.querySelector('.portrait'); if (portrait) portrait.alt = t(p.name);
     $('template-notice').hidden = !p.demo; set('template-notice',tr('TEMPLATE PREVIEW · All profile details, papers, and experience below are illustrative.','模板预览 · 当前个人资料、论文与经历均为示例，请在发布前替换。'));
