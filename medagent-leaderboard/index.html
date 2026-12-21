@@ -3,6 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://haishen-ll.github.io/medagent-leaderboard/">
+<script>
+if (location.protocol === 'https:') {
+  const pageURL = new URL(location.href);
+  if (pageURL.searchParams.has('v') || pageURL.pathname.endsWith('/index.html')) {
+    pageURL.searchParams.delete('v');
+    pageURL.pathname = pageURL.pathname.replace(/index\.html$/, '');
+    location.replace(pageURL.href);
+  }
+}
+</script>
 <title>MedAgent Leaderboard — Ant Healthcare</title>
 <meta name="description" content="Compare AI agents across seven independent benchmarks in clinical reasoning, medical workflows and software engineering.">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+PHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iOSIgZmlsbD0iIzAwODU3NyIvPjxwYXRoIGQ9Ik0zIDE3aDdsNC0xMCA0IDE4IDQtMTEgMiAzaDUiIGZpbGw9Im5vbmUiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iMi4zIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PC9zdmc+">
