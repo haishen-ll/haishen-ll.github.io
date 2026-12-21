@@ -13,7 +13,7 @@
     const tags = ['All', ...new Set(p.publications.flatMap(x => x.tags))];
     $('filters').innerHTML = tags.map(tag => `<button type="button" data-filter="${esc(tag)}" aria-pressed="${filter === tag}">${esc(tag === 'All' ? tr('All papers','全部论文') : tag)}</button>`).join('');
     $('filters').querySelectorAll('button').forEach(button => button.addEventListener('click', () => { filter = button.dataset.filter; papers(); $('filters').querySelectorAll('button').forEach(b => { if (b.dataset.filter === filter) b.focus(); }); }));
-    const boards = [['EHR-Complex','ehr-complex'],['EHR-RobustGym','ehr-robustgym'],['MedUIGym','meduigym'],['MedSWE-Bench','medswe-bench'],['Can LLMs Value the Right Evidence','medevm'],['LiveClin','liveclin']];
+    const boards = [['EHR-Complex','ehr-complex'],['EHR-RobustGym','ehr-robustgym'],['MedUIGym','meduigym'],['MedSWE-Bench','medswe-bench'],['Can LLMs Value the Right Evidence','medevm'],['LiveClin','liveclin'],['DeeperSWE','deeperswe']];
     function benchmark(title) {
       const match = boards.find(([prefix]) => title.startsWith(prefix));
       return match ? link('/medagent-leaderboard/#rank-' + match[1],tr('Leaderboard ↗','排行榜 ↗')) : '';
@@ -29,7 +29,8 @@
     set('language', tr('中文','English')); $('language').setAttribute('aria-label',tr('切换为中文','Switch to English'));
     $('socials').innerHTML = [link(p.email ? `mailto:${p.email}` : '',tr('Email ↗','邮箱 ↗')),link(p.links.scholar,'Google Scholar ↗'),link(p.links.github,'GitHub ↗'),link(p.links.cv,tr('Curriculum Vitae ↗','个人简历 ↗'))].join('');
     set('board-title',tr('Leaderboard','排行榜'));
-    set('board-summary',tr('Compare clinical AI models across six independent benchmarks.','从六个独立评测维度比较医疗智能体的表现。'));
+    set('coding-label',tr('Repository-level coding ↗','仓库级编程 ↗'));
+    set('board-summary',tr('Explore six clinical benchmarks and a separate evaluation of coding agents.','查看六项临床评测，以及独立的通用编程智能体评测。'));
     if (p.portrait && safe(p.portrait) && !document.querySelector('.portrait')) { const img = document.createElement('img'); img.className = 'portrait'; img.src = p.portrait; img.alt = t(p.name); document.querySelector('.network').replaceWith(img); }
     const portrait = document.querySelector('.portrait'); if (portrait) portrait.alt = t(p.name);
     $('template-notice').hidden = !p.demo; set('template-notice',tr('TEMPLATE PREVIEW · All profile details, papers, and experience below are illustrative.','模板预览 · 当前个人资料、论文与经历均为示例，请在发布前替换。'));
@@ -47,7 +48,7 @@
     </article>`).join('');
     for (const group of ['experience','education']) $(`${group}-list`).innerHTML = p[group].map(x => `<article class="resume-entry"><div class="resume-date">${esc(t(x.date))}</div><div><h3>${esc(t(x.title))}</h3><p class="resume-subtitle">${esc(t(x.subtitle))}</p>${t(x.text) ? `<p class="resume-detail">${esc(t(x.text))}</p>` : ''}</div></article>`).join('');
     $('news-list').innerHTML = p.news.map(x => `<article class="news-item"><time>${esc(x.date)}</time><p>${esc(t(x.text))}</p></article>`).join('');
-    set('contact-label',tr('MORE RESEARCH','更多研究')); set('contact-title',tr('Explore the full research record.','探索更多研究工作。')); set('contact-text',tr('Publication records from Google Scholar · Updated December 19, 2026.','论文信息来源于 Google Scholar · 更新于 2026 年 12 月 19 日。'));
+    set('contact-label',tr('MORE RESEARCH','更多研究')); set('contact-title',tr('Explore the full research record.','探索更多研究工作。')); set('contact-text',tr('Publication records from Google Scholar and arXiv · Updated December 21, 2026.','论文信息来源于 Google Scholar 和 arXiv · 更新于 2026 年 12 月 21 日。'));
     $('contact-action').innerHTML = !p.email && p.links.scholar ? link(p.links.scholar, 'Google Scholar ↗') : p.email ? link(`mailto:${p.email}`,tr('Get in touch ↗','联系我 ↗')) : `<span class="contact-placeholder">${tr('Your academic email goes here','在此展示你的学术邮箱')}</span>`;
     set('footer-text',`© ${new Date().getFullYear()} ${t(p.name)} · ${tr('Built with curiosity.','保持好奇，持续探索。')}`); set('back-top',tr('Back to top ↑','回到顶部 ↑'));
   }

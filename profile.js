@@ -1,4 +1,4 @@
-// Publications and models reviewed 2026-12-19.
+// Publications and models reviewed 2026-12-21.
 window.PROFILE = {
   "demo": false,
   "name": {
@@ -73,6 +73,24 @@ window.PROFILE = {
     }
   ],
   "publications": [
+    {
+      "year": "2026",
+      "venue": "arXiv:2612.30583 · 18 Dec 2026",
+      "title": {
+        "en": "DeeperSWE: Same Repository, Deeper Tasks for Coding Agents",
+        "zh": "DeeperSWE: Same Repository, Deeper Tasks for Coding Agents"
+      },
+      "authors": "S Li, Z Zhu, Z Liao, L Ma, Z Zhang, L Liu, Y Shen, J Wang, J Gu",
+      "description": "",
+      "abstract": "",
+      "tags": [
+        "2026"
+      ],
+      "links": {
+        "arXiv": "https://arxiv.org/abs/2612.30583",
+        "PDF": "https://arxiv.org/pdf/2612.30583"
+      }
+    },
     {
       "year": "2026",
       "venue": "arXiv:2612.16318 · 10 Dec 2026",
