@@ -1720,6 +1720,11 @@ footer {
 #ranking:has(th:nth-child(5)):has(.rail) .identity img{display:inline-block;margin-right:4px;vertical-align:middle}
 #ranking:has(th:nth-child(5)):has(.rail) .rail+b{min-width:auto}
 }
+</style><style>
+#results .headline{flex-wrap:wrap;row-gap:14px}
+#results .headline>div:first-child{flex:1 1 400px}
+#results .links{flex-wrap:wrap;gap:7px}
+@media(max-width:550px){#results .links{display:grid;grid-template-columns:auto auto}#results .links a{justify-content:center}}
 </style></head>
 <body>
 <div class="mast"><div class="wrap"><a href="#" class="word"><svg viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#008577"/><path d="M3 17h7l4-10 4 18 4-11 2 3h5" fill="none" stroke="white" stroke-width="2.3" stroke-linejoin="round"/></svg>MedAgent</a>
@@ -1986,7 +1991,7 @@ footer {
     links: {
       paper: 'https://arxiv.org/abs/2609.39371',
       code: 'https://github.com/yitong-qiao/EHR-RobustGym',
-      codeNote: 'Official GitHub repository (code release marked coming soon).'
+      dataset: 'https://www.modelscope.cn/datasets/qiaoyitong/EHR-RobustGym'
     },
     summary: {
       challenge: 'Real hospital charts omit measurements or violate assumptions embedded in clinical queries, causing agents to return plausible but unsupported answers.',
@@ -2211,9 +2216,9 @@ footer {
     affils: '<sup>1</sup>The State Key Laboratory of Blockchain and Data Security, Zhejiang University · <sup>2</sup>Ant Healthcare, Ant Group',
     notes: '* Equal contribution. † Work done during an internship at Ant Group. ‡ Corresponding author (zhixuanchu@zju.edu.cn).',
     links: {
-      paper: 'https://arxiv.org/pdf/2611.30983',
+      paper: 'https://arxiv.org/abs/2611.30983',
       code: 'https://github.com/yitong-qiao/MedUIGym',
-      codeNote: 'Official GitHub repository (code release marked coming soon).'
+      dataset: 'https://www.modelscope.cn/datasets/qiaoyitong/MedUIGym'
     },
     summary: {
       challenge: 'Clinicians review charts, place orders, and write notes through dense graphical EHR screens, whereas medical agents are mostly tested via text or clean APIs.',
@@ -2429,7 +2434,7 @@ footer {
     affils: 'Ant Healthcare, Ant Group',
     notes: '* Equal contribution. † Corresponding author (zhuzhaoyang.zzy@antgroup.com, liulei1497@gmail.com).',
     links: {
-      paper: 'https://arxiv.org/pdf/2612.01540',
+      paper: 'https://arxiv.org/abs/2612.01540',
       code: null,
       codeNote: 'Public code release forthcoming.'
     },
@@ -3082,7 +3087,7 @@ footer {
     const L = b.links;
     const codeBtn = L.code
       ? `<a class="btn" href="${L.code}" target="_blank" rel="noopener" title="${esc(L.codeNote || '')}">💻 Code</a>`
-      : `<span class="btn disabled" title="${esc(L.codeNote || '')}">💻 Code · coming soon</span>`;
+      : '';
 
     const sec = document.createElement('section');
     sec.className = 'bench';
@@ -3390,7 +3395,7 @@ footer {
     const b=benchmarks[di],d=dimensions[di],l=b.leaderboards[split];
     $('#home').style.setProperty('--tone',d[1]);
     $('#dims').innerHTML=dimensions.map(([title,color,path],i)=>`<button style="--tone:${color}" aria-pressed="${di===i}" data-d="${i}"><svg viewBox="0 0 24 24"><path d="${path}"/></svg><strong>${title}</strong><small>${benchmarks[i].name}</small></button>`).join('') + `<a class="cite-card" href="#cite"><svg viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5zM14 3v5h5M9 12h6M9 16h6"/></svg><strong>Cite Benchmarks</strong><small>BibTeX ↗</small></a>`;
-    panel.innerHTML=`<div class="headline"><div><h2>${b.name}</h2><p>${d[3]}</p></div><div class="links"><a class="control" href="#${b.id}">Benchmark details ↓</a><a class="control" target="_blank" rel="noopener" href="${b.links.paper}">Paper ↗</a></div></div>
+    panel.innerHTML=`<div class="headline"><div><h2>${b.name}</h2><p>${d[3]}</p></div><div class="links"><a class="control" href="#${b.id}">Benchmark details ↓</a><a class="control" target="_blank" rel="noopener" href="${b.links.paper}">Paper ↗</a>${b.links.code ? `<a class="control" href="${b.links.code}" target="_blank" rel="noopener">GitHub ↗</a>` : ''}${b.links.dataset ? `<a class="control" href="${b.links.dataset}" target="_blank" rel="noopener">${b.links.dataset.includes('modelscope')?'ModelScope':'Dataset'} ↗</a>` : ''}</div></div>
     <div class="tools"><div class="switches">${labels[di].map((x,i)=>`<button data-split="${i}" aria-pressed="${i===split}">${x}</button>`).join('')}</div>
     <input id="searchModel" type="search" placeholder="Search models" aria-label="Search models"><select id="group" aria-label="Model type"><option value="">All types</option>${[...new Set(l.rows.map(r=>r.tier))].map(k=>`<option value="${k}">${SUITE.tiers[k]}</option>`).join('')}</select>
     <button class="control" id="csv" title="Download filtered results">↓ CSV</button></div>

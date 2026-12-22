@@ -89,7 +89,9 @@ window.PROFILE = {
       "links": {
         "arXiv": "https://arxiv.org/abs/2612.30583",
         "PDF": "https://arxiv.org/pdf/2612.30583"
-      }
+      },
+      "preview": "assets/papers/0.webp",
+      "sourcePage": "https://arxiv.org/pdf/2612.30583#page=4"
     },
     {
       "year": "2026",
@@ -107,7 +109,9 @@ window.PROFILE = {
       "links": {
         "arXiv": "https://arxiv.org/abs/2612.16318",
         "Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&oe=GB&user=jssN4RMAAAAJ&sortby=pubdate&citation_for_view=jssN4RMAAAAJ:k_IJM867U9cC"
-      }
+      },
+      "preview": "assets/papers/1.webp",
+      "sourcePage": "https://arxiv.org/pdf/2612.16318#page=5"
     },
     {
       "year": "2026",
@@ -125,7 +129,9 @@ window.PROFILE = {
       "links": {
         "arXiv": "https://arxiv.org/abs/2612.12990",
         "Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&oe=GB&user=jssN4RMAAAAJ&sortby=pubdate&citation_for_view=jssN4RMAAAAJ:isC4tDSrTZIC"
-      }
+      },
+      "preview": "assets/papers/2.webp",
+      "sourcePage": "https://arxiv.org/pdf/2612.12990#page=3"
     },
     {
       "year": "2026",
@@ -143,7 +149,9 @@ window.PROFILE = {
       "links": {
         "arXiv": "https://arxiv.org/abs/2612.01540",
         "Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&oe=GB&user=jssN4RMAAAAJ&sortby=pubdate&citation_for_view=jssN4RMAAAAJ:TFP_iSt0sucC"
-      }
+      },
+      "preview": "assets/papers/3.webp",
+      "sourcePage": "https://arxiv.org/pdf/2612.01540#page=3"
     },
     {
       "year": "2026",
@@ -161,7 +169,9 @@ window.PROFILE = {
       "links": {
         "arXiv": "https://arxiv.org/abs/2611.38911",
         "Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&oe=GB&user=jssN4RMAAAAJ&sortby=pubdate&citation_for_view=jssN4RMAAAAJ:bEWYMUwI8FkC"
-      }
+      },
+      "preview": "assets/papers/4.webp",
+      "sourcePage": "https://arxiv.org/pdf/2611.38911#page=2"
     },
     {
       "year": "2026",
@@ -178,8 +188,12 @@ window.PROFILE = {
       ],
       "links": {
         "arXiv": "https://arxiv.org/abs/2611.30983",
-        "Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&oe=GB&user=jssN4RMAAAAJ&sortby=pubdate&citation_for_view=jssN4RMAAAAJ:iH-uZ7U-co4C"
-      }
+        "Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&oe=GB&user=jssN4RMAAAAJ&sortby=pubdate&citation_for_view=jssN4RMAAAAJ:iH-uZ7U-co4C",
+        "GitHub": "https://github.com/yitong-qiao/MedUIGym",
+        "Dataset": "https://www.modelscope.cn/datasets/qiaoyitong/MedUIGym"
+      },
+      "preview": "assets/papers/5.webp",
+      "sourcePage": "https://arxiv.org/pdf/2611.30983#page=1"
     },
     {
       "year": "2026",
@@ -196,7 +210,9 @@ window.PROFILE = {
       ],
       "links": {
         "Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=jssN4RMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=jssN4RMAAAAJ:j3f4tGmQtD8C"
-      }
+      },
+      "preview": "assets/papers/6.webp",
+      "sourcePage": "https://arxiv.org/pdf/2610.38391#page=1"
     },
     {
       "year": "2026",
@@ -212,8 +228,13 @@ window.PROFILE = {
         "2026"
       ],
       "links": {
-        "Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=jssN4RMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=jssN4RMAAAAJ:RHpTSmoSYBkC"
-      }
+        "Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=jssN4RMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=jssN4RMAAAAJ:RHpTSmoSYBkC",
+        "GitHub": "https://github.com/yitong-qiao/EHR-RobustGym",
+        "Dataset": "https://www.modelscope.cn/datasets/qiaoyitong/EHR-RobustGym",
+        "arXiv": "https://arxiv.org/abs/2609.39371"
+      },
+      "preview": "assets/papers/7.webp",
+      "sourcePage": "https://arxiv.org/pdf/2609.39371#page=1"
     },
     {
       "year": "2026",
@@ -230,7 +251,9 @@ window.PROFILE = {
       ],
       "links": {
         "Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=jssN4RMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=jssN4RMAAAAJ:R3hNpaxXUhUC"
-      }
+      },
+      "preview": "assets/papers/8.webp",
+      "sourcePage": "https://arxiv.org/pdf/2609.39436#page=1"
     },
     {
       "year": "2026",
@@ -246,8 +269,11 @@ window.PROFILE = {
         "2026"
       ],
       "links": {
-        "Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=jssN4RMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=jssN4RMAAAAJ:TQgYirikUcIC"
-      }
+        "Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=jssN4RMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=jssN4RMAAAAJ:TQgYirikUcIC",
+        "arXiv": "https://arxiv.org/abs/2609.35627"
+      },
+      "preview": "assets/papers/9.webp",
+      "sourcePage": "https://arxiv.org/pdf/2609.35627#page=2"
     },
     {
       "year": "2026",
@@ -264,7 +290,9 @@ window.PROFILE = {
       ],
       "links": {
         "Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=jssN4RMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=jssN4RMAAAAJ:4JMBOYKVnBMC"
-      }
+      },
+      "preview": "assets/papers/10.webp",
+      "sourcePage": "https://aclanthology.org/2026.findings-acl.1260.pdf#page=1"
     },
     {
       "year": "2026",
@@ -281,7 +309,9 @@ window.PROFILE = {
       ],
       "links": {
         "Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=jssN4RMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=jssN4RMAAAAJ:HDshCWvjkbEC"
-      }
+      },
+      "preview": "assets/papers/11.webp",
+      "sourcePage": "https://aclanthology.org/2026.acl-long.999.pdf#page=4"
     },
     {
       "year": "2026",
@@ -298,7 +328,9 @@ window.PROFILE = {
       ],
       "links": {
         "Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=jssN4RMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=jssN4RMAAAAJ:kNdYIx-mwKoC"
-      }
+      },
+      "preview": "assets/papers/12.webp",
+      "sourcePage": "https://arxiv.org/pdf/2406.03712#page=2"
     },
     {
       "year": "2026",
@@ -314,8 +346,13 @@ window.PROFILE = {
         "2026"
       ],
       "links": {
-        "Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=jssN4RMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=jssN4RMAAAAJ:mB3voiENLucC"
-      }
+        "Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=jssN4RMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=jssN4RMAAAAJ:mB3voiENLucC",
+        "GitHub": "https://github.com/yitong-qiao/EHR-Complex",
+        "Dataset": "https://www.modelscope.cn/datasets/qiaoyitong/EHR-Complex",
+        "ACL Anthology": "https://aclanthology.org/2026.emnlp-main.1353/"
+      },
+      "preview": "assets/papers/13.webp",
+      "sourcePage": "https://arxiv.org/pdf/2606.23301#page=2"
     },
     {
       "year": "2026",
@@ -332,7 +369,9 @@ window.PROFILE = {
       ],
       "links": {
         "Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=jssN4RMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=jssN4RMAAAAJ:-f6ydRqryjwC"
-      }
+      },
+      "preview": "assets/papers/14.webp",
+      "sourcePage": "https://arxiv.org/pdf/2602.23803#page=3"
     },
     {
       "year": "2026",
@@ -349,7 +388,9 @@ window.PROFILE = {
       ],
       "links": {
         "Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=jssN4RMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=jssN4RMAAAAJ:4TOpqqG69KYC"
-      }
+      },
+      "preview": "assets/papers/15.webp",
+      "sourcePage": "https://arxiv.org/pdf/2507.22927#page=2"
     },
     {
       "year": "2026",
@@ -366,7 +407,9 @@ window.PROFILE = {
       ],
       "links": {
         "Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=jssN4RMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=jssN4RMAAAAJ:hFOr9nPyWt4C"
-      }
+      },
+      "preview": "assets/papers/16.webp",
+      "sourcePage": "https://arxiv.org/pdf/2602.23103#page=3"
     },
     {
       "year": "2026",
@@ -382,8 +425,13 @@ window.PROFILE = {
         "2026"
       ],
       "links": {
-        "Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=jssN4RMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=jssN4RMAAAAJ:hC7cP41nSMkC"
-      }
+        "Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=jssN4RMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=jssN4RMAAAAJ:hC7cP41nSMkC",
+        "GitHub": "https://github.com/AQ-MedAI/LiveClin",
+        "Dataset": "https://huggingface.co/datasets/AQ-MedAI/LiveClin",
+        "ICLR": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/9f45b2d4ace7ae425e40c7c1d0d37e64-Abstract-Conference.html"
+      },
+      "preview": "assets/papers/17.webp",
+      "sourcePage": "https://arxiv.org/pdf/2602.16747#page=3"
     },
     {
       "year": "2026",
@@ -400,7 +448,9 @@ window.PROFILE = {
       ],
       "links": {
         "Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=jssN4RMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=jssN4RMAAAAJ:qUcmZB5y_30C"
-      }
+      },
+      "preview": "assets/papers/18.webp",
+      "sourcePage": "https://arxiv.org/pdf/2602.10978#page=4"
     },
     {
       "year": "2026",
@@ -417,7 +467,9 @@ window.PROFILE = {
       ],
       "links": {
         "Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=jssN4RMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=jssN4RMAAAAJ:IWHjjKOFINEC"
-      }
+      },
+      "preview": "assets/papers/19.webp",
+      "sourcePage": "https://arxiv.org/pdf/2602.09653#page=3"
     },
     {
       "year": "2026",
@@ -434,7 +486,9 @@ window.PROFILE = {
       ],
       "links": {
         "Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=jssN4RMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=jssN4RMAAAAJ:dhFuZR0502QC"
-      }
+      },
+      "preview": "assets/papers/20.webp",
+      "sourcePage": "https://arxiv.org/pdf/2601.19918#page=6"
     },
     {
       "year": "2025",
@@ -451,7 +505,9 @@ window.PROFILE = {
       ],
       "links": {
         "Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=jssN4RMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=jssN4RMAAAAJ:4DMP91E08xMC"
-      }
+      },
+      "preview": "assets/papers/21.webp",
+      "sourcePage": "https://papers.miccai.org/miccai-2025/paper/0620_paper.pdf#page=4"
     },
     {
       "year": "2025",
@@ -468,7 +524,8 @@ window.PROFILE = {
       ],
       "links": {
         "Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=jssN4RMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=jssN4RMAAAAJ:qxL8FJ1GzNcC"
-      }
+      },
+      "preview": "assets/papers/22.svg"
     },
     {
       "year": "2025",
@@ -485,7 +542,8 @@ window.PROFILE = {
       ],
       "links": {
         "Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=jssN4RMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=jssN4RMAAAAJ:_kc_bZDykSQC"
-      }
+      },
+      "preview": "assets/papers/23.svg"
     },
     {
       "year": "2025",
@@ -502,7 +560,9 @@ window.PROFILE = {
       ],
       "links": {
         "Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=jssN4RMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=jssN4RMAAAAJ:YOwf2qJgpHMC"
-      }
+      },
+      "preview": "assets/papers/24.webp",
+      "sourcePage": "https://arxiv.org/pdf/2501.06429#page=3"
     },
     {
       "year": "2024",
@@ -519,7 +579,9 @@ window.PROFILE = {
       ],
       "links": {
         "Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=jssN4RMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=jssN4RMAAAAJ:Zph67rFs4hoC"
-      }
+      },
+      "preview": "assets/papers/25.webp",
+      "sourcePage": "https://arxiv.org/pdf/2412.06510#page=4"
     },
     {
       "year": "2024",
@@ -536,7 +598,9 @@ window.PROFILE = {
       ],
       "links": {
         "Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=jssN4RMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=jssN4RMAAAAJ:KlAtU1dfN6UC"
-      }
+      },
+      "preview": "assets/papers/26.webp",
+      "sourcePage": "https://arxiv.org/pdf/2408.14976#page=3"
     },
     {
       "year": "2024",
@@ -553,7 +617,8 @@ window.PROFILE = {
       ],
       "links": {
         "Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=jssN4RMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=jssN4RMAAAAJ:MXK_kJrjxJIC"
-      }
+      },
+      "preview": "assets/papers/27.svg"
     },
     {
       "year": "2024",
@@ -570,7 +635,9 @@ window.PROFILE = {
       ],
       "links": {
         "Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=jssN4RMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=jssN4RMAAAAJ:0EnyYjriUFMC"
-      }
+      },
+      "preview": "assets/papers/28.webp",
+      "sourcePage": "https://arxiv.org/pdf/2401.17604#page=2"
     },
     {
       "year": "2024",
@@ -587,7 +654,9 @@ window.PROFILE = {
       ],
       "links": {
         "Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=jssN4RMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=jssN4RMAAAAJ:8k81kl-MbHgC"
-      }
+      },
+      "preview": "assets/papers/29.webp",
+      "sourcePage": "https://arxiv.org/pdf/2403.16446#page=2"
     },
     {
       "year": "2023",
@@ -604,7 +673,9 @@ window.PROFILE = {
       ],
       "links": {
         "Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=jssN4RMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=jssN4RMAAAAJ:hqOjcs7Dif8C"
-      }
+      },
+      "preview": "assets/papers/30.webp",
+      "sourcePage": "https://arxiv.org/pdf/2312.09785#page=3"
     },
     {
       "year": "2023",
@@ -621,7 +692,9 @@ window.PROFILE = {
       ],
       "links": {
         "Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=jssN4RMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=jssN4RMAAAAJ:UebtZRa9Y70C"
-      }
+      },
+      "preview": "assets/papers/31.webp",
+      "sourcePage": "https://arxiv.org/pdf/2312.01040#page=3"
     },
     {
       "year": "2023",
@@ -638,7 +711,9 @@ window.PROFILE = {
       ],
       "links": {
         "Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=jssN4RMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=jssN4RMAAAAJ:Se3iqnhoufwC"
-      }
+      },
+      "preview": "assets/papers/32.webp",
+      "sourcePage": "https://arxiv.org/pdf/2311.08719#page=3"
     },
     {
       "year": "2023",
@@ -655,7 +730,9 @@ window.PROFILE = {
       ],
       "links": {
         "Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=jssN4RMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=jssN4RMAAAAJ:LkGwnXOMwfcC"
-      }
+      },
+      "preview": "assets/papers/33.webp",
+      "sourcePage": "https://arxiv.org/pdf/2308.03432#page=2"
     },
     {
       "year": "2023",
@@ -672,7 +749,9 @@ window.PROFILE = {
       ],
       "links": {
         "Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=jssN4RMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=jssN4RMAAAAJ:ufrVoPGSRksC"
-      }
+      },
+      "preview": "assets/papers/34.webp",
+      "sourcePage": "https://arxiv.org/pdf/2303.01707#page=3"
     },
     {
       "year": "2023",
@@ -689,7 +768,9 @@ window.PROFILE = {
       ],
       "links": {
         "Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=jssN4RMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=jssN4RMAAAAJ:eQOLeE2rZwMC"
-      }
+      },
+      "preview": "assets/papers/35.webp",
+      "sourcePage": "https://arxiv.org/pdf/2212.01083#page=2"
     },
     {
       "year": "2023",
@@ -706,7 +787,9 @@ window.PROFILE = {
       ],
       "links": {
         "Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=jssN4RMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=jssN4RMAAAAJ:roLk4NBRz8UC"
-      }
+      },
+      "preview": "assets/papers/36.webp",
+      "sourcePage": "https://openaccess.thecvf.com/content/ICCV2023/papers/Zeng_Global_Balanced_Experts_for_Federated_Long-Tailed_Learning_ICCV_2023_paper.pdf#page=4"
     },
     {
       "year": "2021",
@@ -723,7 +806,8 @@ window.PROFILE = {
       ],
       "links": {
         "Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=jssN4RMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=jssN4RMAAAAJ:UeHWp8X0CEIC"
-      }
+      },
+      "preview": "assets/papers/37.svg"
     }
   ],
   "projects": [

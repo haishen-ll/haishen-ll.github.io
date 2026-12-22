@@ -18,8 +18,19 @@
       const match = boards.find(([prefix]) => title.startsWith(prefix));
       return match ? link(document.querySelector('.mednav').getAttribute('href') + '#rank-' + match[1],tr('Leaderboard ↗','排行榜 ↗')) : '';
     }
-    $('publication-list').innerHTML = p.publications.filter(x => filter === 'All' || x.tags.includes(filter)).map(x => `<article class="paper"><div class="paper-year">${esc(x.year)}</div><div><span class="venue">${esc(x.venue)}</span><h3>${esc(t(x.title))}</h3><p class="authors">${esc(x.authors)}</p><p class="paper-desc">${esc(t(x.description))}</p><div class="paper-links">${Object.entries(x.links).map(([label,url]) => link(url,label + ' ↗')).join('')}${benchmark(t(x.title))}</div>${t(x.abstract) ? `<details><summary>${tr('Read abstract','查看摘要')}</summary><p>${esc(t(x.abstract))}</p></details>` : ''}</div></article>`).join('');
+    $('publication-list').innerHTML = p.publications.filter(x => filter === 'All' || x.tags.includes(filter)).map(x => `<article class="paper"><button type="button" class="preview" data-figure="${p.publications.indexOf(x)}" aria-label="${tr('Enlarge figure','放大图片')} · ${esc(t(x.title))}"><img loading="lazy" decoding="async" src="${esc(x.preview)}" alt="">${x.sourcePage?'':`<small>${tr('Illustration','示意图')}</small>`}</button><div><h3>${esc(t(x.title))}</h3><span class="venue">${esc(x.venue)}</span><p class="authors">${esc(x.authors)}</p><p class="paper-desc">${esc(t(x.description))}</p><div class="paper-links">${Object.entries(x.links).map(([label,url]) => link(url,label + ' ↗')).join('')}${benchmark(t(x.title))}</div>${t(x.abstract) ? `<details><summary>${tr('Read abstract','查看摘要')}</summary><p>${esc(t(x.abstract))}</p></details>` : ''}</div></article>`).join('');
   }
+  $('publication-list').addEventListener('click', e => {
+    const button = e.target.closest('[data-figure]');
+    if (!button) return;
+    const item = p.publications[Number(button.dataset.figure)];
+    $('figure-image').src = item.preview;
+    set('figure-title',t(item.title));
+    $('dismiss').setAttribute('aria-label',tr('Close','关闭'));
+    $('figure-source').innerHTML = item.sourcePage ? link(item.sourcePage,tr('View figure in paper ↗','查看原文插图 ↗')) : tr('Topic illustration','主题示意图');
+    $('figure').showModal();
+  });
+  $('figure').addEventListener('click',e => { if(e.target === $('figure')) $('figure').close(); });
   function render() {
     document.documentElement.lang = lang; document.body.lang = lang;
     document.title = `${t(p.name)} · ${tr('Research','学术主页')}`;
@@ -55,4 +66,3 @@
   $('language').addEventListener('click', () => { lang = lang === 'en' ? 'zh' : 'en'; try { localStorage.setItem('academic-language',lang); } catch {} render(); });
   render();
 })();
-
