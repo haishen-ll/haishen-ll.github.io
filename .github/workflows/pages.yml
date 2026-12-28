@@ -1,4 +1,4 @@
-name: Deploy academic homepage
+name: Withdraw public site
 on:
   push:
     branches: [master]
@@ -21,9 +21,9 @@ jobs:
       - name: Prepare website
         run: |
           mkdir -p _site
-          cp index.html style.css app.js profile.js .nojekyll _site/
-          cp -R assets _site/assets
-          cp -R medagent-leaderboard _site/medagent-leaderboard
+          # No personal site or leaderboard files are published.
+          cp .nojekyll _site/
+          echo '<!doctype html><meta name="robots" content="noindex"><title>404</title>' > _site/404.html
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload website
